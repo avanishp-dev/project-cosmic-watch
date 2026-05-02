@@ -1,4 +1,4 @@
-# 🌌 Cosmic Watch
+# 🌌 project-Cosmic Watch
 
 <p align="center">
   <strong>Role-ready Django platform for tracking near-Earth asteroids with NASA NeoWs data, mission-style analytics, and personal monitoring workflows.</strong>
